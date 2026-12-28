@@ -1,0 +1,24 @@
+{
+  "name": "ai-qa-testing-lab",
+  "version": "1.0.0",
+  "description": "AI-QA lab: LLM output evaluation harness, AI test-generation review gate, flaky-test analyzer",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --import tsx --test tests/lab.test.ts",
+    "typecheck": "tsc --noEmit",
+    "eval": "node --import tsx --test tests/lab.test.ts",
+    "eval:llm": "LLM_EVAL=1 node --import tsx scripts/eval-llm.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "type": "module"
+}
